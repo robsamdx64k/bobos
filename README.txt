@@ -1,23 +1,20 @@
-BobFarms UserLAnd Miner v1
+BobFarms UserLAnd Miner v2
 
-Copy this folder into Ubuntu UserLAnd, then run:
+This is the repo package for UserLAnd Ubuntu.
 
+Install/update:
   chmod +x install.sh
   ./install.sh
   source ~/.bashrc
   bf
 
-Main commands after install:
+New v2 commands:
+  bf-start
+  bf-stop
+  bf-restart
+  bf-log
+  bf-ps
+  bf-presets
+  bf-watchdog
 
-  bf
-  bf-config
-  bf-install-xmrig
-  mine-xmrig
-  bf-status
-
-This version is UserLAnd-first. It uses no-root safe XMRig config:
-- huge pages disabled
-- MSR disabled
-- pool/wallet/worker generated from ~/bobfarms/configs/bf.env
-
-Later, the Termux version can reuse this same menu/config layout.
+v2 preserves your existing ~/bobfarms/configs/bf.env.
